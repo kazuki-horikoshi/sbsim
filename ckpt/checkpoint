@@ -1,0 +1,12 @@
+model_checkpoint_path: "ckpt-52000"
+all_model_checkpoint_paths: "ckpt-51200"
+all_model_checkpoint_paths: "ckpt-51400"
+all_model_checkpoint_paths: "ckpt-51600"
+all_model_checkpoint_paths: "ckpt-51800"
+all_model_checkpoint_paths: "ckpt-52000"
+all_model_checkpoint_timestamps: 1758987298.6328034
+all_model_checkpoint_timestamps: 1758987811.9348218
+all_model_checkpoint_timestamps: 1758988330.769707
+all_model_checkpoint_timestamps: 1758988849.7244997
+all_model_checkpoint_timestamps: 1758989378.898186
+last_preserved_timestamp: 1758720762.1226242
